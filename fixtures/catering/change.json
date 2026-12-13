@@ -1,0 +1,13 @@
+{
+  "id": "change-catering-1",
+  "business_id": "synthetic-restaurant",
+  "snapshot_revision": 1,
+  "narrative": "Start offering Friday evening off-site catering using the existing kitchen.",
+  "proposed_date": "2027-01-15",
+  "constraints": [
+    "Maintain existing dine-in service"
+  ],
+  "source_ids": [
+    "s-owner"
+  ]
+}

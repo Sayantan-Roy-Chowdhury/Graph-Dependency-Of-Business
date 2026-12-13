@@ -1,0 +1,65 @@
+[
+  {
+    "id": "s-menu",
+    "title": "Current operations note",
+    "origin": "synthetic-fixture",
+    "authority": "internal",
+    "synthetic": true,
+    "captured_at": "2026-12-01",
+    "text": "The restaurant currently serves dine-in and takeaway meals. All meals are prepared in the existing kitchen. No off-site catering is currently offered."
+  },
+  {
+    "id": "s-capacity",
+    "title": "Kitchen schedule",
+    "origin": "synthetic-fixture",
+    "authority": "internal",
+    "synthetic": true,
+    "captured_at": "2026-12-01",
+    "text": "The main kitchen is fully booked for dine-in preparation on Fridays from 4 pm to 7 pm. Catering preparation would use the same main kitchen."
+  },
+  {
+    "id": "s-staff",
+    "title": "Staffing note",
+    "origin": "synthetic-fixture",
+    "authority": "internal",
+    "synthetic": true,
+    "captured_at": "2026-12-01",
+    "text": "The shift lead must be present whenever the main kitchen is in use. The Friday shift lead is assigned to dine-in service."
+  },
+  {
+    "id": "s-policy",
+    "title": "Insurance summary (fictional)",
+    "origin": "synthetic-fixture",
+    "authority": "contract",
+    "synthetic": true,
+    "captured_at": "2026-12-01",
+    "text": "Declared business activities: dine-in restaurant and takeaway service. Coverage for off-site catering has not been confirmed by the broker."
+  },
+  {
+    "id": "s-supplier",
+    "title": "Supplier note",
+    "origin": "synthetic-fixture",
+    "authority": "internal",
+    "synthetic": true,
+    "captured_at": "2026-12-01",
+    "text": "The current packaging order covers takeaway boxes only. No insulated transport containers have been purchased."
+  },
+  {
+    "id": "s-lease",
+    "title": "Lease excerpt (fictional)",
+    "origin": "synthetic-fixture",
+    "authority": "contract",
+    "synthetic": true,
+    "captured_at": "2026-12-01",
+    "text": "The permitted use is operation of a restaurant. Proposed additional uses should be discussed with the landlord; applicability to off-site catering is not established in this excerpt."
+  },
+  {
+    "id": "s-owner",
+    "title": "Owner proposal notes",
+    "origin": "synthetic-fixture",
+    "authority": "owner",
+    "synthetic": true,
+    "captured_at": "2026-12-01",
+    "text": "The owner wants to offer Friday evening off-site catering. Expected order volume, delivery distance and food transport method are not yet known. The local authority has not been consulted."
+  }
+]

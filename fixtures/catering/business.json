@@ -1,0 +1,94 @@
+{
+  "id": "snapshot-demo-1",
+  "business_id": "synthetic-restaurant",
+  "revision": 1,
+  "sector": "food-service",
+  "jurisdiction": {
+    "country": "Canada",
+    "province": "Ontario",
+    "municipality": "London"
+  },
+  "synthetic": true,
+  "entities": [
+    {
+      "id": "dine-in",
+      "kind": "service",
+      "label": "Dine-in"
+    },
+    {
+      "id": "takeaway",
+      "kind": "service",
+      "label": "Takeaway"
+    },
+    {
+      "id": "kitchen",
+      "kind": "resource",
+      "label": "Main kitchen"
+    },
+    {
+      "id": "shift-lead",
+      "kind": "role",
+      "label": "Shift lead"
+    },
+    {
+      "id": "insurance",
+      "kind": "contract",
+      "label": "Insurance summary"
+    },
+    {
+      "id": "packaging",
+      "kind": "resource",
+      "label": "Packaging inventory"
+    },
+    {
+      "id": "lease",
+      "kind": "contract",
+      "label": "Lease"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "src": "dine-in",
+      "dst": "kitchen",
+      "kind": "uses",
+      "source_ids": [
+        "s-menu",
+        "s-capacity"
+      ]
+    },
+    {
+      "id": "e2",
+      "src": "takeaway",
+      "dst": "kitchen",
+      "kind": "uses",
+      "source_ids": [
+        "s-menu"
+      ]
+    },
+    {
+      "id": "e3",
+      "src": "kitchen",
+      "dst": "shift-lead",
+      "kind": "depends_on",
+      "source_ids": [
+        "s-staff"
+      ]
+    }
+  ],
+  "source_ids": [
+    "s-menu",
+    "s-capacity",
+    "s-staff",
+    "s-policy",
+    "s-supplier",
+    "s-lease",
+    "s-owner"
+  ],
+  "unknown_fields": [
+    "off-site permissions",
+    "order volume",
+    "transport method",
+    "delivery distance"
+  ]
+}
